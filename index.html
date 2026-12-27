@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real flowers die. These don't.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene">
+    <canvas id="bouquet-canvas"></canvas>
+
+    <!-- Верхняя надпись -->
+    <div id="top-text" class="caption top-caption"></div>
+
+    <!-- Нижняя надпись -->
+    <div id="bottom-text" class="caption bottom-caption"></div>
+
+    <dialog id="letter-dialog" class="letter-dialog" aria-labelledby="letter-title">
+      <button id="letter-close" class="letter-close" type="button" aria-label="Close letter">×</button>
+      <div id="letter-envelope" class="letter-stage">
+        <div class="letter-envelope-art" aria-hidden="true"></div>
+        <h2 id="letter-title">A little note for you</h2>
+        <p>There is something lovely waiting inside.</p>
+        <button id="letter-open" class="letter-action" type="button" autofocus>Open the letter</button>
+      </div>
+      <article id="letter-content" class="letter-content" hidden>
+        <p>الترجمة إلى العربية
+لو كان بإمكاني أن أهديك شيئاً واحداً، لكان الفرصة لترى نفسك بعينيّ: لطيفة، مشرقة، واستثنائية بهدوء.أنتِ تجعلين العالم ألطف بمجرد وجودك فيه. أينما أخذتنا الحياة، سيظل جزء من قلبي يزهر دائماً من أجلك.</p>
+        <p>Если бы я мог подарить тебе одну вещь, это была бы возможность увидеть себя моими глазами: добрую, сияющую и по-своему удивительную.
+
+Ты делаешь этот мир мягче просто тем, что в нём есть. Куда бы ни завела нас жизнь, частичка моего сердца всегда будет цвести для тебя.</p>
+        <p class="letter-signature">Yours, forever. <span aria-hidden="true">♥</span></p>
+      </article>
+    </dialog>
+
+    <!-- МАЛЕНЬКАЯ КНОПКА ВКЛ/ВЫКЛ МУЗЫКИ -->
+    <button id="music-toggle" class="music-btn" type="button" aria-label="Включить или выключить музыку" title="Музыка">
+      <span class="music-icon" id="music-icon">♪</span>
+    </button>
+  </div>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="Dangerously%20in%20Love%20X%20He%20Loves%20Me%20%20%20weebcore.m4a" type="audio/mp4" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
